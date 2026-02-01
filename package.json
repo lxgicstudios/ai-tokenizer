@@ -1,0 +1,67 @@
+{
+  "name": "ai-tokenizer",
+  "version": "1.0.0",
+  "description": "Token counting and management for LLMs. Count tokens, truncate text, manage budgets. OpenAI, Anthropic, Llama support.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ai-tokenizer": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "tokens",
+    "tokenizer",
+    "tiktoken",
+    "gpt",
+    "openai",
+    "anthropic",
+    "claude",
+    "llama",
+    "mistral",
+    "token-count",
+    "context-window",
+    "truncate",
+    "cli",
+    "npx",
+    "developer-tools",
+    "nodejs",
+    "typescript",
+    "zero-config",
+    "agentic",
+    "ai-agent",
+    "text-processing",
+    "nlp"
+  ],
+  "author": "LXGIC Studios",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lxgicstudios/ai-tokenizer"
+  },
+  "homepage": "https://github.com/lxgicstudios/ai-tokenizer#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/ai-tokenizer/issues"
+  },
+  "dependencies": {
+    "tiktoken": "^1.0.15",
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
